@@ -1,0 +1,59 @@
+* {
+    margin: 0 ;
+    padding: 0 ;
+    box-sizing: border-box ;
+}
+form {
+    background-color: rgb(225, 225, 225) ;
+    border-radius: 15px ;
+}
+.card:hover {
+    border: 1px solid rgb(74, 101, 255) ;
+    box-shadow: 1px 1px 20px rgb(119, 192, 255)  ;
+    transform: scale(1.01);
+}
+/* input {
+    outline: none !important ;
+} */
+.product {
+    width: 30% ;
+    
+}
+.cartsProducts {
+    position: absolute;
+    min-width: 250px ;
+    height: 35px ;
+    text-align: center ;
+    top: 100px ;
+    background-color: #eaeaea;
+    border: 1px solid green ;
+    padding: 5px ;
+    display: none ;
+}
+.cartsProducts a {
+    text-decoration: none ;
+    color: #ddd ;
+    margin: 10px 0 ;
+    padding: 0 57px ;
+    background-color: green ;
+}
+.Logout li {
+    margin: 0 15px ;
+    cursor: pointer ;
+}
+.icon-number {
+    width: 22px ;
+    height: 22px ;
+    text-align: center ;
+    background-color: red ;
+    border-radius: 50% ;
+    position: absolute ;
+    /* overflow: auto ; */
+    top: -5px ;
+    left: 170px ;
+}
+#shoppingIcon i {
+    position: relative ;
+    font-size: 25px ;
+    margin-top: 8px ;
+}
